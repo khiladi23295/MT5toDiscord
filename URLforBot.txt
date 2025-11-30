@@ -1,0 +1,2 @@
+https://discord.com/developers/applications
+https://discord.com/oauth2/authorize?client_id=____&scope=bot&permissions=215040
