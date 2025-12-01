@@ -44,7 +44,7 @@ missing module named _typeshed - imported by setuptools._distutils.dist (conditi
 missing module named _manylinux - imported by packaging._manylinux (delayed, optional), setuptools._vendor.packaging._manylinux (delayed, optional), setuptools._vendor.wheel.vendored.packaging._manylinux (delayed, optional)
 missing module named importlib_resources - imported by setuptools._vendor.jaraco.text (optional)
 missing module named trove_classifiers - imported by setuptools.config._validate_pyproject.formats (optional)
-missing module named pyimod02_importers - imported by C:\Users\DeathStroke\PycharmProjects\DiscordMessageSender\.venv\Lib\site-packages\PyInstaller\hooks\rthooks\pyi_rth_pkgutil.py (delayed)
+missing module named pyimod02_importers - imported by C:\Users\DeathStroke\PycharmProjects\MT5toDiscord\.venv\Lib\site-packages\PyInstaller\hooks\rthooks\pyi_rth_pkgutil.py (delayed)
 missing module named 'watchdog.observers' - imported by werkzeug._reloader (delayed)
 missing module named 'watchdog.events' - imported by werkzeug._reloader (delayed)
 missing module named watchdog - imported by werkzeug._reloader (delayed)

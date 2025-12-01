@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['SendMessageTest.py'],
+    ['MessageSend.py'],
     pathex=[],
     binaries=[],
-    datas=[('config.json', '.')],
+    datas=[],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='SendMessageTest',
+    name='MessageSend',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
